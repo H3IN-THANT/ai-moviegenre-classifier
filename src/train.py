@@ -75,3 +75,9 @@ def main():
 
     MODEL_DIR.mkdir(exist_ok=True)
     joblib.dump(vectorizer, MODEL_DIR / "vectorizer.joblib")
+    joblib.dump(binarizer, MODEL_DIR / "binarizer.joblib")
+    joblib.dump(model, MODEL_DIR / "model.joblib")
+    print("Saved vectorizer, binarizer, and model to models/")
+
+if __name__ == "__main__":
+    main()
